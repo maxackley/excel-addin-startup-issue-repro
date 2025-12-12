@@ -1,11 +1,6 @@
 # Excel Repro Add-in
 
-A simple Excel add-in for reproducing issues with ribbon button states.
-
-## Features
-
-- **Button 1**: Always enabled. When clicked, it enables Button 2.
-- **Button 2**: Disabled by default. Can be enabled by clicking Button 1.
+A simple Excel add-in for reproducing issues with startup behavior.
 
 ## Setup
 
@@ -33,9 +28,7 @@ A simple Excel add-in for reproducing issues with ribbon button states.
 ## Usage
 
 1. Once loaded, you'll see a "Repro" tab in the Excel ribbon
-2. Click "Enable Button 2" to enable the second button
-3. Once enabled, you can click "Button 2"
-
-## Purpose
-
-This add-in is designed to be as simple as possible for reproducing issues with Office add-in ribbon button enabling/disabling functionality.
+2. Click "Show Taskpane" to set the startup behavior to load the add-in next time the workbook is opened
+3. Reopen the workbook and note the add-in (HTML and JS) loads without any interaction
+4. Download the workbook, unzip, edit the webextension XML file to use lowercase reference IDs, rezip, and reupload.
+5. Reopen the workbook and note the add-in will not load unless the task pane is opened.
