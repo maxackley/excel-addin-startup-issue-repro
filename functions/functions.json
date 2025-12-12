@@ -1,0 +1,20 @@
+{
+	"functions": [
+		{
+				"description": "Returns data for a given category.",
+				"id": "GETDATA",
+				"name": "GETDATA",
+				"parameters": [
+						{
+								"description": "The category to filter the data with",
+								"name": "category",
+								"type": "string"
+						}
+				],
+				"result": {
+						"dimensionality": "matrix",
+						"type": "string"
+				}
+		}
+	]
+}

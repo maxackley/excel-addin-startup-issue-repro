@@ -1,0 +1,29 @@
+{
+  "name": "excel-repro",
+  "version": "1.0.0",
+  "description": "Simple Excel add-in for reproducing issues",
+  "private": true,
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:*",
+    "dev:webpack": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "start": "office-addin-dev-certs install && npm run dev",
+    "validate-manifest": "office-addin-manifest validate manifest.xml"
+  },
+  "dependencies": {
+    "@types/office-js": "^1.0.311"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^11.0.0",
+    "file-loader": "^6.2.0",
+    "html-webpack-plugin": "^5.5.0",
+    "npm-run-all": "^4.1.5",
+    "office-addin-dev-certs": "^1.11.3",
+    "office-addin-manifest": "^2.1.2",
+    "ts-loader": "^9.4.2",
+    "typescript": "^4.9.4",
+    "webpack": "^5.75.0",
+    "webpack-cli": "^5.0.1",
+    "webpack-dev-server": "^4.11.1"
+  }
+}

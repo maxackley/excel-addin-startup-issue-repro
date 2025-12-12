@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Excel Repro Add-in</title>
+
+    <!-- Office JavaScript API -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+</head>
+
+<body>
+    <div id="content-main">
+        <div class="padding">
+            <h1>Excel Repro Add-in</h1>
+            <p>This is a simple add-in for reproducing issues.</p>
+            <p>Use the ribbon buttons to test functionality.</p>
+						<div id="insert-communications-button" class="button">Insert Communications</div>
+						<div id="insert-groceries-button" class="button">Insert Groceries</div>
+        </div>
+    </div>
+
+    <script src="./taskpane.js"></script>
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+        .padding {
+            padding: 15px;
+        }
+        .button {
+            background-color: #0078d4;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+            user-select: none;
+        }
+        .button:hover {
+            background-color: #005a9e;
+        }
+    </style>
+</body>
+</html>
